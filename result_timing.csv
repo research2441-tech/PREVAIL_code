@@ -1,0 +1,8 @@
+,0
+fit_classifier_s,1.0
+fit_sap_map_s,0.04306459426879883
+score_ms_per_patient,0.048695285435955506
+correction_ms_per_week,0.10202939693744366
+crc_ms_per_week,0.19360047120314378
+em_ms_per_week,1.2280451945769482
+forecaster_refit_s_per_year_h1,18.3
